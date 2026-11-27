@@ -4,6 +4,8 @@ Prototip web-aplikacije koja raspoređuje transportne naloge radnih strojeva na 
 
 **Live demo:** https://uprenttest.vercel.app/
 
+**Prijava u demo:** korisničko ime `antonio`, lozinka `1359` (samo zaštita demoa na klijentu, nije prava autentikacija).
+
 ![Rezultat optimizacije](docs/screenshots/02-rezultat.png)
 
 ## Rezultat za podatke iz zadatka

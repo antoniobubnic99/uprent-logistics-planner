@@ -462,4 +462,10 @@ export const en: Catalog = {
   'io.tooBig': (p) => `The file is too large (${p.mb} MB). The maximum is ${p.max} MB.`,
   'io.tooManyRows': (p) => `Too many rows (${p.what}: ${p.n}). The maximum is ${p.max} per section.`,
   'io.linkWarning': 'Anyone with the link can see all the data in it (vehicles, locations, orders). Nothing is sent to a server, but share the link only with people who may see this data.',
+  // ---------- login ----------
+  'login.title': 'Sign in',
+  'login.username': 'Username',
+  'login.password': 'Password',
+  'login.submit': 'Sign in',
+  'login.error': 'Wrong username or password.',
 }

@@ -465,4 +465,10 @@ export const de: Catalog = {
   'io.tooBig': (p) => `Die Datei ist zu groß (${p.mb} MB). Höchstens ${p.max} MB sind erlaubt.`,
   'io.tooManyRows': (p) => `Zu viele Zeilen (${p.what}: ${p.n}). Höchstens ${p.max} je Abschnitt.`,
   'io.linkWarning': 'Wer den Link hat, sieht alle Daten darin (Fahrzeuge, Standorte, Aufträge). Es wird nichts an einen Server gesendet, aber teilen Sie den Link nur mit Personen, die diese Daten sehen dürfen.',
+  // ---------- login ----------
+  'login.title': 'Anmelden',
+  'login.username': 'Benutzername',
+  'login.password': 'Passwort',
+  'login.submit': 'Anmelden',
+  'login.error': 'Falscher Benutzername oder falsches Passwort.',
 }

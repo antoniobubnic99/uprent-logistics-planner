@@ -470,4 +470,10 @@ export const fr: Catalog = {
   'io.tooBig': (p) => `Le fichier est trop volumineux (${p.mb} Mo). La taille maximale est de ${p.max} Mo.`,
   'io.tooManyRows': (p) => `Trop de lignes (${p.what} : ${p.n}). Au plus ${p.max} par section.`,
   'io.linkWarning': 'Toute personne disposant du lien voit toutes ses données (véhicules, lieux, ordres). Rien n’est envoyé à un serveur, mais ne partagez le lien qu’avec des personnes autorisées à voir ces données.',
+  // ---------- login ----------
+  'login.title': 'Connexion',
+  'login.username': 'Nom d’utilisateur',
+  'login.password': 'Mot de passe',
+  'login.submit': 'Se connecter',
+  'login.error': 'Nom d’utilisateur ou mot de passe incorrect.',
 }

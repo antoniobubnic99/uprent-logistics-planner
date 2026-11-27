@@ -492,4 +492,10 @@ export const hr = {
   'io.tooBig': (p: { mb: number; max: number }) => `Datoteka je prevelika (${p.mb} MB). Najveća dopuštena veličina je ${p.max} MB.`,
   'io.tooManyRows': (p: { what: string; n: number; max: number }) => `Previše redaka (${p.what}: ${p.n}). Najviše je ${p.max} po sekciji.`,
   'io.linkWarning': 'Tko god ima link, vidi sve podatke iz njega (vozila, lokacije, naloge). Podaci se ne šalju na server, ali link dijeli samo s osobama kojima smiješ pokazati te podatke.',
+  // ---------- login ----------
+  'login.title': 'Prijava',
+  'login.username': 'Korisničko ime',
+  'login.password': 'Lozinka',
+  'login.submit': 'Prijavi se',
+  'login.error': 'Pogrešno korisničko ime ili lozinka.',
 } as const
