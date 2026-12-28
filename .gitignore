@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Strix — nalazi sadrže radne exploite
+/strix_runs/
